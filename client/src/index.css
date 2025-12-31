@@ -1,0 +1,365 @@
+/* General Reset */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+
+/* Navbar */
+header {
+  background-color: #1e3a8a;
+  color: white;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header h1 {
+  font-size: 24px;
+}
+
+header nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.no-events {
+  text-align: center;
+  margin-top: 60px;
+  color: #555;
+}
+
+.no-events-img {
+  width: 120px;
+  height: 120px;
+  opacity: 0.6;
+  margin-bottom: 20px;
+}
+
+.no-events h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+  color: #1e3a8a; /* primary color */
+}
+
+.no-events p {
+  font-size: 16px;
+  color: #777;
+}
+
+.create-event-container {
+  max-width: 600px;
+  margin: 40px auto;
+  background-color: white;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.create-event-container h2 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 24px;
+}
+
+.create-event-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.create-event-form label {
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+.create-event-form input,
+.create-event-form textarea {
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.create-event-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.create-event-form button {
+  padding: 12px;
+  background-color: #1e3a8a;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.create-event-form button:hover {
+  background-color: #3b5fd1;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .create-event-container {
+    margin: 20px;
+    padding: 20px;
+  }
+}
+.auth-container {
+  max-width: 400px;
+  margin: 80px auto;
+  background-color: white;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.auth-container h2 {
+  color: #1e3a8a;
+  margin-bottom: 24px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.auth-form label {
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+.auth-form input {
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.auth-form button {
+  padding: 12px;
+  background-color: #1e3a8a;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.auth-form button:hover {
+  background-color: #3b5fd1;
+}
+
+.auth-footer {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #555;
+}
+
+.auth-footer a {
+  color: #1e3a8a;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .auth-container {
+    margin: 40px 16px;
+    padding: 24px;
+  }
+}
+/* Auth container - shared with Login page */
+.auth-container {
+  max-width: 400px;
+  margin: 80px auto;
+  background-color: white;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.auth-container h2 {
+  color: #1e3a8a;
+  margin-bottom: 24px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.auth-form label {
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+.auth-form input {
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.auth-form button {
+  padding: 12px;
+  background-color: #1e3a8a;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.auth-form button:hover {
+  background-color: #3b5fd1;
+}
+
+.auth-footer {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #555;
+}
+
+.auth-footer a {
+  color: #1e3a8a;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .auth-container {
+    margin: 40px 16px;
+    padding: 24px;
+  }
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* Hero / Banner */
+.hero {
+  background: url("https://images.unsplash.com/photo-1503424886301-53b5f6f90041?auto=format&fit=crop&w=1470&q=80") center/cover no-repeat;
+  height: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.6);
+  margin-bottom: 20px;
+}
+
+.hero h2 {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+/* Event grid */
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  padding: 32px;
+}
+
+/* Event Card */
+.event-card {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.event-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.event-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.event-card-content {
+  padding: 16px;
+}
+
+.event-card-content h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.event-card-content p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Card footer */
+.event-card-footer {
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.event-card-footer span {
+  font-size: 12px;
+  color: #777;
+}
+
+.event-card-footer button {
+  background-color: #1e3a8a;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.event-card-footer button:hover {
+  background-color: #3b5fd1;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 16px;
+  background-color: #1e3a8a;
+  color: white;
+}
